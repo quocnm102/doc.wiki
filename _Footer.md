@@ -1,5 +1,5 @@
-Name: Quốc
-Alias: Henry
-Email: nguyenminhqoc@gmail.com
-Skype: nguyenquoc666
-Linkedin: [quocnm102](https://www.linkedin.com/in/quocnm102)
+Name: Quốc <br />
+Alias: Henry <br />
+Email: nguyenminhqoc@gmail.com <br />
+Skype: nguyenquoc666 <br />
+Linkedin: [quocnm102](https://www.linkedin.com/in/quocnm102) <br />
